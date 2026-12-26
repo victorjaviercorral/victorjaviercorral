@@ -2,65 +2,57 @@
 
 **Senior IT Project Manager & Delivery Leader** · Málaga, Spain
 
-12+ years delivering complex software at scale, SaaS platforms, API integrations, and cross-functional teams of up to 45 engineers across travel tech, banking, sports tech, telecom, and EU-funded R&D.
+12+ years leading technical delivery across travel tech, banking, telecom, sports tech and EU-funded R&D. I also define, specify and build my own products, end to end.
+
+[Portfolio](https://victorjaviercorral.com) · [LinkedIn](https://linkedin.com/in/victorjaviercorral) · [Email](mailto:victorjaviercorral@outlook.es)
 
 ---
 
-## Human-AI Copilot Framework for Product Development
+## Products
 
-A spec-driven way to work with AI coding agents, so an AI never quietly guesses its way into your product. It classifies a project along two independent axes how much definition it's worth, and what you're exposing yourself to and only asks for the rigor that classification actually requires: nothing for a private script, GDPR and accessibility checks by default for a product collecting user data in the EU.
+### [Alinea](https://alinea.victorjaviercorral.com) · live demo
 
-Ships as an installable [Claude Code](https://docs.claude.com/en/docs/claude-code) plugin: 15 commands, a blind quality-gate reviewer, and compliance checklists for privacy, accessibility and security built to scale from a weekend prototype to a production product without either one carrying the other's overhead.
+**See which initiatives will lose money while you can still act.** Alinea follows every initiative from business case to close, so you see a loss coming before it is final. It checks each business case against the real capacity of every role, and counts the work of AI agents only once its evidence meets your rules.
 
-[![Repo](https://img.shields.io/badge/GitHub-Human--AI--Copilot--Framework-24292E?style=flat&logo=github&logoColor=white)](https://github.com/victorjaviercorral/Human-AI-Copilot-Framework-for-Product-Development)
-[![License: MIT](https://img.shields.io/badge/license-MIT-22C55E.svg)](https://github.com/victorjaviercorral/Human-AI-Copilot-Framework-for-Product-Development/blob/main/LICENSE)
-[![Version](https://img.shields.io/badge/version-1.3.1-333.svg)](https://github.com/victorjaviercorral/Human-AI-Copilot-Framework-for-Product-Development/blob/main/CHANGELOG.md)
+[Open the demo](https://alinea.victorjaviercorral.com): no sign-up, nothing to install, in Spanish for now.
+
+### [Product Flow Kit](https://github.com/victorjaviercorral/product-flow-kit-showcase) · coming soon
+
+The four toolkit engines below, connected so the number one produces is the number the next one needs. Self-hosted. The showcase has the architecture, the design decisions and screenshots.
+
+### [Bricks Virtual Collector](https://bricks-virtual-collector.vercel.app) · live
+
+An anonymous virtual museum for brick-building collections. EXIF and GPS data are stripped from every upload, there is no direct messaging, and moderation never reveals who anyone is. [Source code](https://github.com/victorjaviercorral/BricksVirtualCollector).
 
 ---
 
-## What I'm building
+## Human-AI Copilot Framework
 
-[`victorjaviercorral.com`](https://victorjaviercorral.com) Personal portfolio and a growing open-source toolkit for IT delivery leaders.
+**A spec-driven way to work with AI coding agents, so an AI never quietly guesses its way into your product.** It looks at how much definition a project is worth and what it exposes you to, then asks only for the rigor that calls for: nothing for a private script, GDPR and accessibility checks for a product that collects user data in the EU.
 
-### PM Toolkit — free, no login required
+It is an open-source (MIT) plugin for Claude Code. [Install it or read the docs](https://github.com/victorjaviercorral/Human-AI-Copilot-Framework-for-Product-Development).
 
-| Tool | What it solves |
-|------|----------------|
-| [**Delivery Estimator**](https://victorjaviercorral.com/tools/delivery-estimator) · `v2.0` | Probabilistic delivery forecasting via Monte Carlo simulation. Input scope and throughput → get P50/P85/P95 confidence dates. |
-| [**API Risk Assessment**](https://victorjaviercorral.com/tools/api-risk-assessment) · `v2.0` | Structured risk evaluation for third-party API integrations. 6 dimensions, 30 questions, dynamic mitigations, PDF export for stakeholder sign-off. |
-| [**Delivery Flow Metrics Analyzer**](https://victorjaviercorral.com/tools/delivery-flow-metrics-analyzer) · `flow-method-1.0` | Turns a Jira/Linear/Azure DevOps CSV export into cycle-time percentiles, throughput trend, WIP aging and a 7-family findings engine. |
-| [**Product Prioritization Compass**](https://victorjaviercorral.com/tools/product-prioritization-compass) · `v1.0` | Scores the same backlog with RICE, Weighted Scoring and WSJF at once, and surfaces where and why the methods disagree instead of handing over one ranking to trust blindly. |
+---
 
-### In progress, in parallel
+## PM Toolkit: free, no login
 
-- **Product-Flow-Kit** the paid, interconnected evolution of the toolkit above: one framework where each tool's output feeds the next (flow throughput → forecast → WSJF job size), self-hosted for teams. Private repo, active development.
-- **[BricksVirtualCollector](https://github.com/victorjaviercorral/LegoVirtualMuseum)** a personal Lego collection manager, and the real-world pilot project used to validate the Human-AI Copilot Framework end-to-end on an MVP with user data (Stage: MVP · Exposure: X2).
+Four tools that run entirely in your browser. Free for non-commercial use (CC BY-NC 4.0).
+
+| Tool | What it answers |
+|------|-----------------|
+| [**Product Prioritization Compass**](https://victorjaviercorral.com/tools/product-prioritization-compass) | What comes first? Scores one backlog with RICE, Weighted Scoring and WSJF, and shows where and why they disagree. |
+| [**Delivery Estimator**](https://victorjaviercorral.com/tools/delivery-estimator) | When will it be done? Monte Carlo over scope, throughput and risks, with P50, P85 and P95 dates. |
+| [**API Risk Assessment**](https://victorjaviercorral.com/tools/api-risk-assessment) | How risky is this integration? 30 questions across 6 dimensions, with mitigations and a PDF for sign-off. |
+| [**Delivery Flow Metrics Analyzer**](https://victorjaviercorral.com/tools/delivery-flow-metrics-analyzer) | How is the work flowing? Turns a Jira, Linear or Azure DevOps CSV into cycle time, throughput and WIP aging. |
 
 ---
 
 ## Delivery track record
 
-| Metric | Context |
-|--------|---------|
-| **45 engineers** led simultaneously | FIFA Competition Management System · Globant/Sportian |
-| **€3.6M portfolio** managed | Capgemini · Telefónica España |
-| **35% faster delivery** | API integration cycle reduction · Lleego |
-| **10+ EU H2020 projects** | Atos Research & Innovation |
-| **>4.7 / 5.0 leadership score** | Globant Top Leader · Feedback For Leaders 2023 |
+- **35% faster API integrations**, from 24 to 16 weeks, at Lleego
+- **€3.6M managed services portfolio** for Telefónica España, at Capgemini
+- **FIFA Competition Management System and Santander One App UK**, at Globant / Sportian
+- **Top Leader at Globant 2023**, scored above 4.7 out of 5 by the team
+- **EU-funded R&D**: €1.5M+ managed and €900K in new funding won, at Atos
 
----
-
-## How I work
-
-`Agile · Scrum · Kanban` &nbsp; `SDLC & Release Management` &nbsp; `API Integrations (REST / NDC / JSON / XML)`  
-`Cross-functional team leadership` &nbsp; `P&L & Forecasting` &nbsp; `Stakeholder & Vendor Management`  
-`JIRA · Confluence` &nbsp; `Risk Management` &nbsp; `Continuous Improvement` &nbsp; `AI-native / spec-driven product development`
-
-**Certifications:** CSPO · Master in Digital PM — IEBS Business School (A+) · Master in Multilateral PM — ICEX
-
----
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-victorjaviercorral-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/victorjaviercorral)
-[![Portfolio](https://img.shields.io/badge/Portfolio-victorjaviercorral.com-22C55E?style=flat&logo=googlechrome&logoColor=white)](https://victorjaviercorral.com)
+More in the [case studies](https://victorjaviercorral.com/#cases).
